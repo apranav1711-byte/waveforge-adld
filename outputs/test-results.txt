@@ -1,0 +1,13 @@
+Test project C:/Users/ashiv/OneDrive/Documents/ChatGPT/adld el/build/msvc
+    Start 1: gain_correctness
+1/4 Test #1: gain_correctness .................   Passed    0.01 sec
+    Start 2: engine_correctness
+2/4 Test #2: engine_correctness ...............   Passed    0.05 sec
+    Start 3: wav_gain_integration
+3/4 Test #3: wav_gain_integration .............   Passed    2.89 sec
+    Start 4: wav_export_integration
+4/4 Test #4: wav_export_integration ...........   Passed    1.32 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   4.28 sec

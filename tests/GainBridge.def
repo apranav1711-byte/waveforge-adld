@@ -1,0 +1,3 @@
+EXPORTS
+    gain_scalar
+    gain_ramp_scalar
